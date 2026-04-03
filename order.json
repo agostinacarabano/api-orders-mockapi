@@ -1,0 +1,17 @@
+{
+  "OrderID": "001",
+  "Address": "Malvinas Argentinas 2482, Buenos Aires, Argentina",
+  "Status": "Pendiente",
+  "Articles": [
+    {
+      "Name": "Artículo A",
+      "Quantity": 1,
+      "Dangerous": false
+    },
+    {
+      "Name": "Artículo B",
+      "Quantity": 10,
+      "Dangerous": true
+    }
+  ]
+}
